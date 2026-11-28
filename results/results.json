@@ -1,0 +1,264 @@
+{
+ "headline": "CODING_UNVERIFIABLE + SURVIVES_SPECIES_LEVEL",
+ "results": {
+  "n_trials": 29584,
+  "n_participants": 4165,
+  "n_pairs": 70,
+  "n_species": 11,
+  "strength_cut": 66.0,
+  "trial_ci_authors_formula": {
+   "mean": 0.5639872904272579,
+   "se": 0.0028831227053227894,
+   "lo": 0.5583363699248253,
+   "hi": 0.5696382109296906,
+   "n": 29584
+  },
+  "B0_participants": {
+   "mean": 0.5639872904272579,
+   "lo": 0.5579322441262848,
+   "hi": 0.5703100044132294,
+   "reps_ok": 2000
+  },
+  "B1_participants_x_pairs": {
+   "mean": 0.5639872904272579,
+   "lo": 0.525974186364209,
+   "hi": 0.600364639453135,
+   "reps_ok": 2000
+  },
+  "B2_participants_x_species": {
+   "mean": 0.5639872904272579,
+   "lo": 0.5063376957721829,
+   "hi": 0.6349705309624641,
+   "reps_ok": 2000
+  },
+  "pair_level": {
+   "mean_of_pair_means": 0.5388795675458053,
+   "n_pairs_above_half": 44,
+   "flip": {
+    "k": 70,
+    "obs": 0.03887956754580524,
+    "p_one": 0.005259973700131499,
+    "p_two": 0.010604946975265124,
+    "exact": false,
+    "reps": 200000
+   }
+  },
+  "species_level": {
+   "flip_exact": {
+    "k": 11,
+    "obs": 0.06968416044590062,
+    "p_one": 0.0107421875,
+    "p_two": 0.021484375,
+    "exact": true
+   },
+   "n_species": 11,
+   "n_above_half": 9,
+   "share_above_half": 0.8181818181818182,
+   "sign_test_p_one": 0.03271484375
+  },
+  "species_table": [
+   {
+    "species": "Pacific field cricket",
+    "category": "Insect",
+    "n_pairs": 5,
+    "n_trials": 5750,
+    "agreement_pair_weighted": 0.7181241895627144,
+    "agreement_trial_weighted": 0.7189565217391304
+   },
+   {
+    "species": "Green tree frog",
+    "category": "Frog",
+    "n_pairs": 4,
+    "n_trials": 2549,
+    "agreement_pair_weighted": 0.5361313385586066,
+    "agreement_trial_weighted": 0.5358964299725383
+   },
+   {
+    "species": "Song sparrow",
+    "category": "Bird",
+    "n_pairs": 20,
+    "n_trials": 4313,
+    "agreement_pair_weighted": 0.5456995225796091,
+    "agreement_trial_weighted": 0.539067934152562
+   },
+   {
+    "species": "Canary",
+    "category": "Bird",
+    "n_pairs": 5,
+    "n_trials": 1106,
+    "agreement_pair_weighted": 0.5907217970259098,
+    "agreement_trial_weighted": 0.5822784810126582
+   },
+   {
+    "species": "Tungara frog",
+    "category": "Frog",
+    "n_pairs": 8,
+    "n_trials": 4903,
+    "agreement_pair_weighted": 0.5445726260853345,
+    "agreement_trial_weighted": 0.5413012441362431
+   },
+   {
+    "species": "Singing mouse",
+    "category": "Mammal",
+    "n_pairs": 6,
+    "n_trials": 3263,
+    "agreement_pair_weighted": 0.5342506226624347,
+    "agreement_trial_weighted": 0.534171008274594
+   },
+   {
+    "species": "Bow-winged grasshopper",
+    "category": "Insect",
+    "n_pairs": 2,
+    "n_trials": 2165,
+    "agreement_pair_weighted": 0.4499877965939697,
+    "agreement_trial_weighted": 0.44988452655889144
+   },
+   {
+    "species": "Midwife toad",
+    "category": "Frog",
+    "n_pairs": 1,
+    "n_trials": 613,
+    "agreement_pair_weighted": 0.5938009787928222,
+    "agreement_trial_weighted": 0.5938009787928222
+   },
+   {
+    "species": "Zebra finch",
+    "category": "Bird",
+    "n_pairs": 17,
+    "n_trials": 3723,
+    "agreement_pair_weighted": 0.4568578612346929,
+    "agreement_trial_weighted": 0.45688960515713134
+   },
+   {
+    "species": "Colorado dwarf frog",
+    "category": "Frog",
+    "n_pairs": 1,
+    "n_trials": 580,
+    "agreement_pair_weighted": 0.5758620689655173,
+    "agreement_trial_weighted": 0.5758620689655173
+   },
+   {
+    "species": "Hourglass treefrog",
+    "category": "Frog",
+    "n_pairs": 1,
+    "n_trials": 619,
+    "agreement_pair_weighted": 0.7205169628432956,
+    "agreement_trial_weighted": 0.7205169628432956
+   }
+  ],
+  "categories": {
+   "Bird": {
+    "n_pairs": 42,
+    "n_species": 3,
+    "n_trials": 9142,
+    "mean_of_pair_means": 0.5150995970883693,
+    "flip": {
+     "k": 42,
+     "obs": 0.015099597088369282,
+     "p_one": 0.23089884550577247,
+     "p_two": 0.46383768081159593,
+     "exact": false,
+     "reps": 200000
+    }
+   },
+   "Frog": {
+    "n_pairs": 15,
+    "n_species": 5,
+    "n_trials": 9264,
+    "mean_of_pair_means": 0.5594190915679158,
+    "flip": {
+     "k": 15,
+     "obs": 0.05941909156791583,
+     "p_one": 0.0032049839750801245,
+     "p_two": 0.00662996685016575,
+     "exact": false,
+     "reps": 200000
+    }
+   },
+   "Insect": {
+    "n_pairs": 7,
+    "n_species": 2,
+    "n_trials": 7915,
+    "mean_of_pair_means": 0.6415137915716445,
+    "flip": {
+     "k": 7,
+     "obs": 0.14151379157164448,
+     "p_one": 0.02376488117559412,
+     "p_two": 0.04648476757616212,
+     "exact": false,
+     "reps": 200000
+    }
+   },
+   "Mammal": {
+    "n_pairs": 6,
+    "n_species": 1,
+    "n_trials": 3263,
+    "mean_of_pair_means": 0.5342506226624347,
+    "flip": {
+     "k": 6,
+     "obs": 0.03425062266243468,
+     "p_one": 0.09402952985235073,
+     "p_two": 0.18679406602966986,
+     "exact": false,
+     "reps": 200000
+    }
+   }
+  },
+  "strength_all": {
+   "slope": 0.0025924552851108356,
+   "p_one": 0.07639236076392361,
+   "reps": 10000,
+   "n_pairs": 106,
+   "slope_per_10_points": 0.025924552851108354
+  },
+  "strength_above_cut": {
+   "slope": 0.007254367168733891,
+   "p_one": 0.0096990300969903,
+   "reps": 10000,
+   "n_pairs": 70,
+   "slope_per_10_points": 0.07254367168733891
+  },
+  "position": null,
+  "calibration": {
+   "sd_between_pairs": 0.12046577438606287,
+   "N1_pairs_independent": {
+    "trial_ci": 0.77,
+    "B1_user_x_pair": 0.02,
+    "B2_user_x_species": 0.05,
+    "species_flip_two_sided": 0.03,
+    "pair_flip_two_sided": 0.02,
+    "sims": 200,
+    "boot_reps": 200
+   },
+   "N2_species_shared_sign": {
+    "trial_ci": 0.84,
+    "B1_user_x_pair": 0.38,
+    "B2_user_x_species": 0.075,
+    "species_flip_two_sided": 0.03,
+    "pair_flip_two_sided": 0.53,
+    "sims": 200,
+    "boot_reps": 200
+   }
+  },
+  "coding": {
+   "n_file_checked": 0,
+   "n_label_checked": 0,
+   "n_position_known": 0,
+   "match_file": null,
+   "match_label": null,
+   "share_good_first": null,
+   "verdict": "CODING_UNVERIFIABLE",
+   "order_flag": false,
+   "source": null,
+   "avail_goodbad": 0,
+   "avail_stimlist": 0,
+   "n_both_sources": 29584,
+   "goodbad_vs_stimlist_agreement": 1.0,
+   "label_mismatch_share": null,
+   "n_label_mismatch_checked": 0,
+   "outcome_used": "published correct"
+  },
+  "claim_verdict": "SURVIVES_SPECIES_LEVEL",
+  "headline": "CODING_UNVERIFIABLE + SURVIVES_SPECIES_LEVEL"
+ }
+}

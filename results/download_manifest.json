@@ -1,0 +1,42 @@
+{
+ "commit": "4e22cccb430296045c52de8384e0e43b38ad6aee",
+ "files": {
+  "data/animal-sounds-data.csv": {
+   "url": "https://raw.githubusercontent.com/themusiclab/animal-sounds/4e22cccb430296045c52de8384e0e43b38ad6aee/data/animal-sounds-data.csv",
+   "bytes": 15000484,
+   "expected_bytes": 15000484,
+   "git_blob_sha1": "5848f8a9f4b3e8bae0bdcb0ed5daba8fb5b1617e",
+   "expected_git_blob_sha1": "5848f8a9f4b3e8bae0bdcb0ed5daba8fb5b1617e",
+   "sha256": "8b75d35a49a1540ee7b123b752118a8ef4b120ebb6f125ce45506ee98b21a93d",
+   "ok": true
+  },
+  "experiment/stim-list.js": {
+   "url": "https://raw.githubusercontent.com/themusiclab/animal-sounds/4e22cccb430296045c52de8384e0e43b38ad6aee/experiment/stim-list.js",
+   "bytes": 19583,
+   "expected_bytes": 19583,
+   "git_blob_sha1": "ea013ee5bc7a200cbc83c7280657750b2fc0b9ed",
+   "expected_git_blob_sha1": "ea013ee5bc7a200cbc83c7280657750b2fc0b9ed",
+   "sha256": "bb1b18950f4f67973a539a6b3f2a5e498fa1cc8e6da7ec8eb7cde5e7fe3db60f",
+   "ok": true
+  },
+  "experiment/experiment.js": {
+   "url": "https://raw.githubusercontent.com/themusiclab/animal-sounds/4e22cccb430296045c52de8384e0e43b38ad6aee/experiment/experiment.js",
+   "bytes": 18493,
+   "expected_bytes": 18493,
+   "git_blob_sha1": "5aba05a59fb4475892beb8048cd1ab3c7bc9ff47",
+   "expected_git_blob_sha1": "5aba05a59fb4475892beb8048cd1ab3c7bc9ff47",
+   "sha256": "1b5eec099b1b4fd95d82a06d871b391649ed6790038feed1df838db96ad62b89",
+   "ok": true
+  },
+  "experiment/animalSounds_plugin.js": {
+   "url": "https://raw.githubusercontent.com/themusiclab/animal-sounds/4e22cccb430296045c52de8384e0e43b38ad6aee/experiment/animalSounds_plugin.js",
+   "bytes": 14710,
+   "expected_bytes": 14710,
+   "git_blob_sha1": "5cb103b7ce21b732b43bc0579fb3410e705f9624",
+   "expected_git_blob_sha1": "5cb103b7ce21b732b43bc0579fb3410e705f9624",
+   "sha256": "8ee4f6a4822c637522213616de411e9ca94a8e13806ae3a1f2d0457e0158fee3",
+   "ok": true
+  }
+ },
+ "all_ok": true
+}
