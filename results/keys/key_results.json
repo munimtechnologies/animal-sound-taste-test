@@ -1,0 +1,94 @@
+{
+ "brier": 0.16831666666666667,
+ "grades": {
+  "K1": true,
+  "K2": false,
+  "K3": false,
+  "K4": true,
+  "K5": true,
+  "K6": true
+ },
+ "headline": "UNRESOLVED",
+ "n_graded": 6,
+ "priors": {
+  "K1": 0.75,
+  "K2": 0.7,
+  "K3": 0.07,
+  "K4": 0.7,
+  "K5": 0.55,
+  "K6": 0.6
+ },
+ "report": {
+  "columns": {
+   "AnimalStrength": "AnimalStrength",
+   "BadAudio": "BadAudio",
+   "GoodAudio": "GoodAudio",
+   "audio_1": "audio_1",
+   "audio_2": "audio_2",
+   "correct": "correct",
+   "user_id": "user_id"
+  },
+  "missing": [],
+  "n_rows": 48567,
+  "pairs_with_unique_label": 160,
+  "stimlist_items": 164,
+  "unusable_rows": 0
+ },
+ "results": {
+  "all": {
+   "participants": {
+    "binomial_p_two_sided": 0.0137181850586785,
+    "const_file": 30,
+    "const_file_all_F": 26,
+    "const_label": 13,
+    "const_label_all_F": 13,
+    "expected_const_random_responding": 6.799979344198846,
+    "n_informative": 3734,
+    "n_near_eligible": 2925,
+    "n_participants": 4196,
+    "n_trials_informative": 46052,
+    "near_both": 3,
+    "near_file": 98,
+    "near_label": 46,
+    "verdict": "UNRESOLVED"
+   },
+   "trials": {
+    "mean_correct": 0.5400168838923549,
+    "mean_correct_good_first": 0.6128872161793292,
+    "mean_correct_good_second": 0.46777103493521405,
+    "n_trials": 48567,
+    "share_good_first": 0.49784833323038274,
+    "share_label_AB": 1.0,
+    "share_swapped": 0.5021516667696172
+   }
+  },
+  "headline": "UNRESOLVED",
+  "main": {
+   "participants": {
+    "binomial_p_two_sided": 0.09873714670538902,
+    "const_file": 20,
+    "const_file_all_F": 14,
+    "const_label": 10,
+    "const_label_all_F": 7,
+    "expected_const_random_responding": 5.520140580847851,
+    "n_informative": 1283,
+    "n_near_eligible": 469,
+    "n_participants": 4165,
+    "n_trials_informative": 14040,
+    "near_both": 0,
+    "near_file": 16,
+    "near_label": 4,
+    "verdict": "UNRESOLVED"
+   },
+   "trials": {
+    "mean_correct": 0.5639872904272579,
+    "mean_correct_good_first": 0.6239460370994941,
+    "mean_correct_good_second": 0.5037604173724507,
+    "n_trials": 29584,
+    "share_good_first": 0.5011154678204435,
+    "share_label_AB": 1.0,
+    "share_swapped": 0.49888453217955653
+   }
+  }
+ }
+}

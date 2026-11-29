@@ -1,0 +1,22 @@
+{
+ "all_ok": true,
+ "commit": "4e22cccb430296045c52de8384e0e43b38ad6aee",
+ "files": {
+  "data/animal-sounds-data.csv": {
+   "bytes": 15000484,
+   "expected_bytes": 15000484,
+   "expected_git_blob_sha1": "5848f8a9f4b3e8bae0bdcb0ed5daba8fb5b1617e",
+   "git_blob_sha1": "5848f8a9f4b3e8bae0bdcb0ed5daba8fb5b1617e",
+   "ok": true,
+   "url": "https://raw.githubusercontent.com/themusiclab/animal-sounds/4e22cccb430296045c52de8384e0e43b38ad6aee/data/animal-sounds-data.csv"
+  },
+  "experiment/stim-list.js": {
+   "bytes": 19583,
+   "expected_bytes": 19583,
+   "expected_git_blob_sha1": "ea013ee5bc7a200cbc83c7280657750b2fc0b9ed",
+   "git_blob_sha1": "ea013ee5bc7a200cbc83c7280657750b2fc0b9ed",
+   "ok": true,
+   "url": "https://raw.githubusercontent.com/themusiclab/animal-sounds/4e22cccb430296045c52de8384e0e43b38ad6aee/experiment/stim-list.js"
+  }
+ }
+}
